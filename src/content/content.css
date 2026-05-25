@@ -1,0 +1,129 @@
+#github-local-notes-root {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 10000;
+  width: min(360px, calc(100vw - 36px));
+  color: #24292f;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#github-local-notes-root .gln-card {
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgba(31, 35, 40, 0.18);
+  overflow: hidden;
+}
+
+#github-local-notes-root.is-collapsed .gln-label,
+#github-local-notes-root.is-collapsed .gln-form,
+#github-local-notes-root.is-collapsed .gln-list {
+  display: none;
+}
+
+#github-local-notes-root .gln-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #d8dee4;
+  background: #f6f8fa;
+}
+
+#github-local-notes-root .gln-header span {
+  display: block;
+  margin-top: 2px;
+  color: #57606a;
+  font-size: 12px;
+}
+
+#github-local-notes-root button,
+#github-local-notes-root select,
+#github-local-notes-root input,
+#github-local-notes-root textarea {
+  font: inherit;
+}
+
+#github-local-notes-root .gln-header button,
+#github-local-notes-root .gln-form button {
+  border: 1px solid #0969da;
+  border-radius: 6px;
+  background: #0969da;
+  color: #fff;
+  cursor: pointer;
+}
+
+#github-local-notes-root .gln-header button {
+  width: 30px;
+  height: 30px;
+}
+
+#github-local-notes-root .gln-label,
+#github-local-notes-root .gln-form {
+  display: grid;
+  gap: 8px;
+  padding: 12px 14px;
+}
+
+#github-local-notes-root .gln-label {
+  color: #57606a;
+  font-size: 12px;
+}
+
+#github-local-notes-root select,
+#github-local-notes-root input,
+#github-local-notes-root textarea {
+  width: 100%;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #fff;
+}
+
+#github-local-notes-root textarea {
+  resize: vertical;
+}
+
+#github-local-notes-root .gln-form button {
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+#github-local-notes-root .gln-list {
+  max-height: 260px;
+  overflow: auto;
+  padding: 0 14px 14px;
+}
+
+#github-local-notes-root .gln-empty {
+  margin: 0;
+  color: #57606a;
+  font-size: 13px;
+}
+
+#github-local-notes-root .gln-note {
+  border-top: 1px solid #d8dee4;
+  padding: 12px 0;
+}
+
+#github-local-notes-root .gln-note p {
+  margin: 0 0 8px;
+  white-space: pre-wrap;
+}
+
+#github-local-notes-root .gln-note span {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  border-radius: 999px;
+  background: #ddf4ff;
+  color: #0969da;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+#github-local-notes-root .gln-note time {
+  color: #6e7781;
+  font-size: 12px;
+}

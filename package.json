@@ -1,0 +1,19 @@
+{
+  "name": "github-local-notes-extension",
+  "version": "0.1.0",
+  "description": "A privacy-first browser extension for keeping local notes on GitHub issues and pull requests.",
+  "type": "module",
+  "license": "MIT",
+  "author": "XU ZHIWEN <xzw1349@gmail.com>",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.307",
+    "esbuild": "^0.27.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  }
+}

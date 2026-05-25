@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Local Notes",
+  "version": "0.1.0",
+  "description": "Keep private local notes on GitHub issues and pull requests.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://github.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "GitHub Local Notes",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*/issues/*", "https://github.com/*/*/pull/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
